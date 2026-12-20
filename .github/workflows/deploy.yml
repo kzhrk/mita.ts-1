@@ -20,7 +20,7 @@ jobs:
         run: pnpm i
       - name: Generate slide
         run: pnpm build
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: slides/dist
   deploy:
